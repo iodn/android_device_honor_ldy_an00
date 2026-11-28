@@ -1,0 +1,2 @@
+type sysfs_ldy_an00_touch_wake, fs_type, sysfs_type;
+allow system_server sysfs_ldy_an00_touch_wake:file rw_file_perms;

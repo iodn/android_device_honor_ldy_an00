@@ -1,3 +1,4 @@
 genfscon sysfs /devices/platform/mtk-leds/leds/lcd-backlight/mt_brightness_hw_changed u:object_r:honor_ldy_an00_apl_backlight_hw_state:s0
 genfscon sysfs /kernel/ldy_reset_guard u:object_r:sysfs_ldy_reset_guard:s0
 genfscon proc /sys/kernel/combine_key u:object_r:proc_ldy_reset_diagnostic:s0
+genfscon sysfs /devices/platform/honor_thp/easy_wakeup_gesture u:object_r:sysfs_ldy_an00_touch_wake:s0
