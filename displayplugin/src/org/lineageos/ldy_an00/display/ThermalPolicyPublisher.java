@@ -40,6 +40,7 @@ final class ThermalPolicyPublisher {
         for(Entry entry:mEntries.values())entry.policy.offerAplBatteryLevel(level);
     }
     void manualHistoryLux(Float lux) {
+        if (java.util.Objects.equals(mManualHistoryLux, lux)) return;
         mManualHistoryLux=lux;
         for(Entry entry:mEntries.values())entry.policy.offerManualHistoryLux(lux);
     }
