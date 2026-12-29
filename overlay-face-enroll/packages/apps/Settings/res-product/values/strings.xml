@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="security_settings_face_enroll_introduction_message" product="default">Use your face to unlock your phone. It may unlock even when your eyes are closed.</string>
+    <string name="security_settings_face_settings_footer_attention_not_supported" product="default">Just looking at your phone can unlock it by accident. Someone could also hold it up to your face and unlock it even when your eyes are closed.\n\nSomeone who looks a lot like you, such as an identical twin, may be able to unlock your phone.\n\nYou can set up one face at a time. To add another face, delete the current one first.</string>
+</resources>

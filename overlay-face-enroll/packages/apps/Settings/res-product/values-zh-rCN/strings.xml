@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="security_settings_face_enroll_introduction_message" product="default">使用面部识别解锁手机。即使您闭着眼，手机也可能解锁。</string>
+    <string name="security_settings_face_settings_footer_attention_not_supported" product="default">看一眼手机就可能在无意中将其解锁。即使您闭着眼，他人也可能将手机对准您的面部来解锁。\n\n与您长相非常相似的人（例如同卵双胞胎）也可能解锁您的手机。\n\n一次只能录入一张面孔。如需录入其他面孔，请先删除当前面孔。</string>
+</resources>

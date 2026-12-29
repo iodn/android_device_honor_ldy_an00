@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="security_settings_face_enroll_introduction_message" product="default">顔認証でスマートフォンのロックを解除します。目を閉じていてもロックが解除されることがあります。</string>
+    <string name="security_settings_face_settings_footer_attention_not_supported" product="default">スマートフォンを見ただけで、意図せずロックが解除されることがあります。目を閉じていても、他の人がスマートフォンをあなたの顔にかざすとロックが解除されることがあります。\n\n一卵性双生児など、顔がよく似ている人もロックを解除できることがあります。\n\n登録できる顔は 1 つだけです。別の顔を登録するには、現在の顔を削除してください。</string>
+</resources>
