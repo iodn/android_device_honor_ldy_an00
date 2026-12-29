@@ -101,7 +101,7 @@ public final class ThermalPolicyPlugin implements Plugin {
                 boolean exclusiveApl=StockAplDeployment.qualifyAndClaim(
                         SystemProperties.getBoolean("ro.display.apl_bridge",false),
                         mHdrSceneState==StockLcdPolicy.HdrSceneState.BASELINE,
-                        StockAplDeployment.COHORT.keySet().stream().collect(
+                        StockAplDeployment.VENDOR_KEYS.stream().collect(
                                 java.util.stream.Collectors.toMap(key -> key,
                                         key -> SystemProperties.get(key,""))));
                 if(exclusiveApl && !mAplRuntime.bind(true))mPublisher.invalidateApl();
