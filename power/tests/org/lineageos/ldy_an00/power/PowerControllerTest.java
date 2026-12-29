@@ -96,6 +96,32 @@ public final class PowerControllerTest {
         f.releaseLast();
         f.controller.update(true, true, false);
         f.count(2);
+        f.backend.ignore = false;
+        f.controller.update(false, true, false); // Already released after the failed verification.
+        f.count(2);
+        f.controller.update(true, true, false);
+        f.drain();
+        f.count(3);
+        if (PowerPolicy.released(f.backend.requests.get(2))) {
+            throw new AssertionError("Re-enabling saver did not restore its limits");
+        }
+
+        f = new Fixture();
+        f.backend.failedSendsRemaining = 1;
+        f.controller.update(false, false, false);
+        f.drain();
+        f.count(2);
+        f.releaseLast();
+        f.controller.update(false, false, false); // Still in the failed screen-off interval.
+        f.count(2);
+        f.controller.update(false, false, true); // A call needs the cached release.
+        f.count(2);
+        f.controller.update(false, false, false);
+        f.drain();
+        f.count(3);
+        if (PowerPolicy.released(f.backend.requests.get(2))) {
+            throw new AssertionError("Screen-off limits did not recover after the call");
+        }
 
         f = new Fixture();
         f.backend.failRead = true;

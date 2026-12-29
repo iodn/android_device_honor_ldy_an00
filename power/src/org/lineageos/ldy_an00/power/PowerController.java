@@ -83,6 +83,7 @@ final class PowerController {
         if (!Arrays.equals(desired, mDesired)) {
             // A cached vote still supersedes retries for an intervening policy.
             mDesired = desired.clone();
+            mBlocked = null; // Only suppress a failed request until the policy changes.
             mGeneration++;
             mRetries = 0;
         }
