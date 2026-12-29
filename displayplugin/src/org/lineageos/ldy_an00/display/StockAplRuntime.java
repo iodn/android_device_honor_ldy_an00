@@ -63,6 +63,8 @@ final class StockAplRuntime {
     }
     void refreshBacklight() {
         requireOwner();
+        // displayPower() samples the current command before each screen-on decision.
+        if (!mReady.get() || !Boolean.TRUE.equals(mScreenOn)) return;
         // Exact stock setBacklight ignores raw0; no invented false threshold event.
         if(mThreshold.observe(mBacklight.readRawCommand()))
             update(StockAplHistogramSnapshotBuilder.ScreenEvent.NONE);
